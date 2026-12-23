@@ -1,1 +1,55 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SMS Consent Policy | EKSA Logistics Inc.</title><link rel="canonical" href="https://www.eksalogistic.ca/sms-consent.html"><link rel="stylesheet" href="/styles.css?v=7"><style>body{font-family:Inter,Arial,sans-serif;line-height:1.7} .policy{max-width:850px;margin:40px auto;padding:0 24px} .policy h1{font-size:2rem} .policy h2{font-size:1.3rem;margin-top:28px} .policy a{color:#2458a6;text-decoration:underline} .policy blockquote{border-left:3px solid #2458a6;padding:12px 20px;margin:20px 0;background:#f3f6fa}</style></head><body><main class="policy"><a href="/"><img src="/eksa-logo.jpg" width="150" alt="EKSA Logistics home"></a><h1>SMS Consent Policy</h1><p>EKSA Logistics Inc. · December 5, 2026</p><p>EKSA Logistics Inc. offers optional transactional text messages about deliveries, including tracking links, estimated arrival, delivery confirmation and exceptions. Typically three delivery updates are sent per order; frequency may vary. Message and data rates may apply. Reply STOP to unsubscribe or HELP for assistance. Contact info@eksalogistic.ca.</p><h2>Consent collection</h2><p>Before SMS enrollment, recipients must affirmatively agree through an optional, unchecked checkbox on an EKSA or participating merchant order form. Providing a telephone number alone is not consent. Consent is not a condition of purchase. Participating merchants must transmit evidence of consent to EKSA before messages are enabled. The following is the required consent wording, not a live enrollment form.</p><blockquote>I agree to receive transactional SMS delivery notifications from EKSA Logistics Inc. Typically three updates per order; frequency may vary. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is optional. See our <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms and Conditions</a>.</blockquote><p>Enrollment must be confirmed by text after consent is recorded. No promotional messages are included. SMS must remain disabled where consent cannot be verified.</p><hr><p><a href="/sms-consent.html">SMS Consent</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a> · <a href="/">Home</a></p></main></body></html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delivery text updates | EKSA Logistics Inc.</title>
+<link rel="canonical" href="https://www.eksalogistic.ca/sms-consent.html">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6fb;color:#142d4b;font:16px/1.5 system-ui,sans-serif}
+main{width:min(660px,95%);margin:2vh auto;background:white;border:1px solid #d8e4ef;border-radius:18px;padding:clamp(17px,4vw,32px);box-shadow:0 8px 28px #133b6710}
+header{display:flex;align-items:center;gap:18px;font-weight:700}img{width:108px;display:block}
+h1{font-size:clamp(24px,5vw,32px);line-height:1.18;margin:16px 0 10px;letter-spacing:-.03em}
+p{margin:10px 0}a{color:#064fa5;text-underline-offset:3px}
+input,button,textarea{font:inherit}input[type=tel],textarea{width:100%;padding:10px 12px;border:1px solid #73869d;border-radius:8px;margin:5px 0}
+label{display:block;font-weight:650;margin-top:16px}.choice{display:flex;gap:11px;font-weight:400;cursor:pointer;background:#eff6ff;padding:14px;border-radius:10px}
+input[type=checkbox]{width:21px;height:21px;flex:none;accent-color:#054a98;margin:2px 0}
+button,.action{display:inline-block;padding:12px 18px;border:0;border-radius:8px;background:#074f9e;color:white;text-decoration:none;cursor:pointer;font-weight:650}
+footer,.note{font-size:14px;color:#405676}footer{margin-top:20px;border-top:1px solid #dbe3ed;padding-top:12px}
+:focus-visible{outline:3px solid #2373d8;outline-offset:3px}#error{color:#a51d25}h2{font-size:20px}
+</style></head><body><main>
+<header><a href="/"><img src="/eksa-logo.jpg" alt="EKSA home"></a>EKSA Logistics Inc.</header>
+<h1>Get delivery updates by text</h1>
+<p>For your current EKSA delivery only. You can receive your order without signing up. No marketing messages.</p>
+<p class="note">SMS service is pending approval. No texts will be sent while service is inactive.</p>
+<form id="request" autocomplete="off">
+<label for="phone">Mobile number for this delivery</label>
+<input type="tel" id="phone" inputmode="tel" placeholder="(416) 555-0123" maxlength="22" required>
+<label class="choice"><input id="agree" type="checkbox"><span id="wording">I agree to receive SMS delivery updates from EKSA Logistics Inc. at the number provided, including tracking links, arrival estimates, delivery confirmations or delivery attempts. Typically 3 messages per delivery. Frequency varies. Message and data rates may apply. Reply STOP to unsubscribe or HELP for help. Consent is optional and is not a condition of purchase or delivery.</span></label>
+<p><a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a> &nbsp;·&nbsp; <a href="/terms.html" target="_blank" rel="noopener">Terms and Conditions</a></p>
+<p class="note">Review your request here, then send it from your email app to info@eksalogistic.ca. EKSA must verify your request against your delivery before enabling updates.</p>
+<p id="error" role="alert"></p>
+<button type="submit">Review SMS opt-in request</button>
+</form>
+<section id="review" hidden>
+<h2 tabindex="-1" id="heading">One step left — send your request</h2>
+<p>Nothing has been sent yet. Open your email app and send the message to <strong>info@eksalogistic.ca</strong> from the email used for your order. If your app does not open, copy the message below and email it to us.</p>
+<textarea readonly rows="8" aria-label="Your consent request" id="message"></textarea>
+<a class="action" id="email">Open email app</a> &nbsp; <button id="edit">Edit</button>
+</section>
+<noscript>Enable JavaScript to review your request or email info@eksalogistic.ca for assistance.</noscript>
+<footer>Questions or want to withdraw consent? <a href="mailto:info@eksalogistic.ca">info@eksalogistic.ca</a> · <a href="tel:+16479045845">647-904-5845</a><p>Providing a number alone does not enroll you. A sent email provides a written record of your request. An unverified request does not authorize texts. Never include health or payment information.</p></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+el('request').addEventListener('submit',e=>{
+ e.preventDefault();
+ const raw=el('phone').value.trim(), n=raw.replace(/[ ().-]/g,'');
+ if(!/^(?:\+?1)?[2-9]\d{2}[2-9]\d{6}$/.test(n)){el('error').textContent='Enter a valid 10-digit mobile number with area code.';el('phone').focus();return}
+ if(!el('agree').checked){el('error').textContent='No texts requested. Select the checkbox only if you want updates. Your delivery is unaffected.';el('agree').focus();return}
+ const body='Mobile number: +1'+n.slice(-10)+'\n\n'+el('wording').textContent+'\n\nFor my current delivery only.\nhttps://www.eksalogistic.ca/sms-consent.html\nConsent version 2026-12-23';
+ el('error').textContent='';el('message').value=body;
+ el('email').href='mailto:info@eksalogistic.ca?subject=EKSA%20delivery%20SMS%20opt-in&body='+encodeURIComponent(body);
+ el('request').hidden=true;el('review').hidden=false;el('heading').focus();
+});
+el('edit').onclick=()=>{el('review').hidden=true;el('request').hidden=false;el('agree').checked=false;el('phone').focus()};
+window.addEventListener('pageshow',()=>{el('agree').checked=false;el('request').hidden=false;el('review').hidden=true;el('message').value='';el('email').removeAttribute('href')});
+</script></body></html>
